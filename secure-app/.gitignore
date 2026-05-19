@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+dependency-check-report.html
+dependency-check-report.xml
+.scannerwork/
